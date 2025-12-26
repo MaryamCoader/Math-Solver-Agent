@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(E:\\\\Mathsolveragent\\\\venv\\\\Scripts\\\\pip.exe install:*)",
+      "Bash(./venv/Scripts/pip.exe install:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(./venv/Scripts/python.exe:*)"
+    ]
+  }
+}

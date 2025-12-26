@@ -1,0 +1,7 @@
+# This folder will contain the built frontend files
+# Run the following commands to build and copy:
+# 1. cd mathmate-ui
+# 2. npm install
+# 3. npm run build
+# 4. cd ..
+# 5. xcopy /E /I /Y mathmate-ui\dist\* static\assets\
